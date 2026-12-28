@@ -1,4 +1,5 @@
 import { useState, useRef, useEffect } from "react";
+import PhotoCompare from "./PhotoCompare";
 import Cathedral from "./Cathedral";
 import Swarm from "./Swarm";
 import "./App.css";
@@ -289,6 +290,7 @@ export default function App() {
           toggle={toggle}
         />
         <Cathedral />
+        <PhotoCompare />
         <section id="tales">
           <img
             loading="lazy"
@@ -321,4 +323,5 @@ export default function App() {
     </>
   );
 }
+
 

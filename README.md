@@ -1,16 +1,21 @@
-# React + Vite
+# Discover Girona
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An interactive guide to Girona with a trip planner, a 3D cathedral tour and a local legend.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Install [Node.js 24](https://nodejs.org/) with npm. Open a terminal in the folder containing `package.json` and run:
 
-## React Compiler
+```sh
+npm install
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Open the URL shown in the terminal (usually http://localhost:5173). Press `Ctrl+C` to stop the server.
 
-## Expanding the Oxlint configuration
+For later visits, just run `npm run dev`.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+
+## Photography
+
+The photographs onyar-film.webp (03A) and balconies.webp (10A), including their edited versions, are © the site author. All rights reserved. Please obtain permission before reuse. Third-party images remain subject to their own licences.
