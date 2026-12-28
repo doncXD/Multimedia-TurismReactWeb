@@ -1,0 +1,19 @@
+onyar — https://unsplash.com/photos/a-river-running-through-a-city-next-to-tall-buildings-kl3cqv3PnHA
+cathedral — https://unsplash.com/photos/a-group-of-people-walking-up-stairs-LPmbgEpVIn8
+walls — https://unsplash.com/photos/a-city-with-a-brick-wall-HGrVIJc_ajg
+bridge — https://unsplash.com/photos/a-red-bridge-with-a-clock-on-top-of-it-upTGekgoYkE
+call — https://unsplash.com/photos/narrow-cobblestone-alleyway-with-stone-buildings-and-archway-OAMzDbP69zQ
+river — https://unsplash.com/photos/assorted-color-buildings-under-clear-blue-sky-cVhZX5tEYGo
+church — https://unsplash.com/photos/a-person-standing-in-a-large-cathedral-with-stained-glass-windows-AFvb-PBrpEI
+skyline — https://unsplash.com/photos/a-river-running-through-a-city-next-to-tall-buildings-rW-_jbYJFRM 
+Photographs from Unsplash, resized and converted to WebP. https://unsplash.com/license
+Original synthetic bells and swarm soundscape, 36 seconds.
+Fonts distributed under the SIL Open Font License (see fonts/).
+Local history and folklore:
+https://www.girona.cat/turisme/docs/mapa_girona.pdf
+https://www.3cat.cat/3catinfo/les-mosques-van-salvar-girona-la-llegenda-que-les-va-convertir-en-protectores-de-la-ciutat/noticia/3436066/
+
+Cathedral — original Blender exterior study with approximate proportions.
+Architectural references
+https://patrimoni.gencat.cat/en/collection/cathedral-santa-maria-de-girona
+https://historiesdelgotic.museunacional.cat/en/el-gotic-catala/santa-maria-cathedral-in-girona/
