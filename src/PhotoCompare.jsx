@@ -72,13 +72,13 @@ export default function PhotoCompare() {
           <img
             loading="lazy"
             className="corrected"
-            src={"/images/" + photo.file + ".webp"}
+            src={"./images/" + photo.file + ".webp"}
             alt={photo.alt}
           />
           <img
             loading="lazy"
             className="original"
-            src={"/images/" + photo.file + ".webp"}
+            src={"./images/" + photo.file + ".webp"}
             alt=""
           />
           <span className="before" hidden={split < 24}>

@@ -105,7 +105,7 @@ function Hero({ open, count }) {
       <img
         className="landscape"
         key={slide}
-        src={"/images/" + slides[slide][0] + ".webp"}
+        src={"./images/" + slides[slide][0] + ".webp"}
         alt={slides[slide][1]}
       />
       <header>
@@ -191,7 +191,7 @@ function Activities({ saved, toggle, open }) {
           .filter((s) => filter === "All" || s[2] === filter)
           .map(([id, title, type, time, desc]) => (
             <article key={id}>
-              <img loading="lazy" src={"/images/" + id + ".webp"} alt="" />
+              <img loading="lazy" src={"./images/" + id + ".webp"} alt="" />
               <button
                 aria-pressed={saved.includes(id)}
                 aria-label={"Save " + title}
@@ -236,7 +236,7 @@ function Trip({ drawer, saved, toggle }) {
           </p>
           {items.map(([id, title, , time]) => (
             <div className="row" key={id}>
-              <img src={"/images/" + id + ".webp"} alt="" />
+              <img src={"./images/" + id + ".webp"} alt="" />
               <div>
                 {title}
                 <br />
@@ -294,7 +294,7 @@ export default function App() {
         <section id="tales">
           <img
             loading="lazy"
-            src="/images/church.webp"
+            src="./images/church.webp"
             alt="Gothic arches in Girona"
           />
           <div>
@@ -316,7 +316,7 @@ export default function App() {
       </main>
       <footer>
         <Logo />
-        <a href="/credits.txt">Credits</a>
+        <a href="./credits.txt">Credits</a>
         <a href="#home">Back to top ↑</a>
       </footer>
       <Trip drawer={drawer} saved={saved} toggle={toggle} />

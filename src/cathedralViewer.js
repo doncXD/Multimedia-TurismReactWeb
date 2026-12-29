@@ -4,8 +4,8 @@ import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 
 export async function mount(host, play) {
   const [asset, path] = await Promise.all([
-    new GLTFLoader().loadAsync("/models/girona.glb"),
-    fetch("/models/climb.json").then((r) => r.json()),
+    new GLTFLoader().loadAsync("./models/girona.glb"),
+    fetch("./models/climb.json").then((r) => r.json()),
   ]);
   const renderer = new T.WebGLRenderer({ alpha: true, antialias: true });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.65));

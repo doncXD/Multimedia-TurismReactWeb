@@ -1,5 +1,7 @@
 # Discover Girona
 
+[Open the website](https://doncxd.github.io/Multimedia-TurismReactWeb/)
+
 An interactive guide to Girona with a trip planner, a 3D cathedral tour and a local legend.
 
 ## Run locally

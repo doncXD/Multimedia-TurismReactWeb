@@ -52,7 +52,7 @@ export default function Cathedral() {
         {state === "failed" ? (
           <p>
             3D is unavailable in this browser.{" "}
-            <a href="/models/girona.glb" download>
+            <a href="./models/girona.glb" download>
               Download the model
             </a>
           </p>
@@ -100,7 +100,7 @@ export default function Cathedral() {
         />
         {state !== "ready" ? (
           <img
-            src="/images/cathedral.webp"
+            src="./images/cathedral.webp"
             alt="The cathedral from the foot of the stairs"
           />
         ) : (

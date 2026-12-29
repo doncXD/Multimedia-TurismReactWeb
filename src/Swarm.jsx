@@ -136,7 +136,7 @@ export default function Swarm() {
       >
         <audio
           ref={audio}
-          src="/audio/sant-narcis.mp3"
+          src="./audio/sant-narcis.mp3"
           preload="none"
           muted={muted}
           onTimeUpdate={(e) => setTime(Math.floor(e.target.currentTime))}
